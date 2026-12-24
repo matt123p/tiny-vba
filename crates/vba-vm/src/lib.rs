@@ -382,12 +382,14 @@ fn intrinsic_context<'a>(
             formatting_service,
             last_error_number,
         ),
-        None => runtime::IntrinsicContext::no_services(
+        None => runtime::IntrinsicContext::with_services(
             mode,
             "unconfigured",
             "unconfigured",
             "unconfigured",
             0,
+            string_service,
+            date_service,
         ),
     };
     let context = context.with_random_state(random_state);

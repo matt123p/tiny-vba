@@ -5,6 +5,18 @@ composition layer. The host owns document objects and trust; tiny-vba owns VBA
 execution and the reusable editor/debugger. A sibling checkout is needed only for
 optional cross-repository acceptance gates.
 
+## Clock and date conversion
+
+Before starting an IDE session, use `Ide::configure_clock_service` for time and
+`Ide::configure_date_conversion_service` for date parsing. Reset the IDE before
+changing either provider. Direct VM sessions expose `Session::set_clock_service`
+and `Session::set_date_conversion_service`.
+
+Date conversion works independently of string comparison. Without explicit
+locale and calendar metadata, the provider receives `unconfigured` for both
+and decides which inputs it accepts. See the [intrinsic inventory](vba-intrinsic-functions.md)
+for functions that require a provider.
+
 ## Native calls and capabilities
 
 `vba-foreign` supplies a host-neutral Rust protocol for calls, properties,
