@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "profile": "m8-local-v1",
-  "date": "2026-11-22",
+  "date": "2026-12-24",
   "local_status": "NOT_RUN",
   "office_observations": "NOT_RUN",
-  "selection_sha256": "fa479e9bf722411ad7f580be62865711de9a2b1fb3cf12452662c02ec51a89f2",
-  "runtime_tree_sha256": "1a238c962ef1710fd2ad65796299bb527aca1f612ec8bb702e9c0984f1ea0a31",
+  "selection_sha256": "a2eaa1cfdc90383a3e755366e68597999c4d188526384eb8dfaf128c7b7d99b5",
+  "runtime_tree_sha256": "87f1be4ab8c151c2174d50ebf16beed0cd7e3727e968bda984c8809fdb5853d4",
   "evidence_basis": [
     "authored-contract",
     "inherited-mac-oracle"
   ],
   "gates": [],
-  "notes": "Project instance reference counting and linear form tab ranking and UserForm inside size and SetFocus before Show candidate. Historical full local and host receipts remain archived under baseline-2026-11-08. Fresh checks are recorded separately; remote platform results require GitHub Actions."
+  "notes": "Host clock and date conversion candidate. Historical full local and host receipts remain archived under baseline-2026-11-08. Fresh checks are recorded separately."
 }
